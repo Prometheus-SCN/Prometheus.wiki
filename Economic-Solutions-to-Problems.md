@@ -1,0 +1,12 @@
+#tldr; Think like a banker
+Capitalism with fiat currency as its token under central banks have the drawbacks of
+* cyclical consumption to pay debt
+* impossible to repay debt
+* exponential increase in debt per increase currency
+* impossible to pay
+* increase in currency without real substance
+* demeaning affect on value of human life
+* artificial scarcity
+* creates propaganda as value
+* Gives semi-permanent unfair advantages to those with more capital
+* aggregates power in groups and disenfranchises individuals
