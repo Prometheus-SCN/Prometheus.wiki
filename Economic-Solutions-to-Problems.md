@@ -29,4 +29,6 @@ Capitalism with commodity backed currency as its token have the drawbacks of
 Both have benefits of
 * incentivizing production
 * incentivizing human cooperation
-* 
+* common provides unit of measurement for value to humans
+
+The primary role of a banker is to store valuables to humans and create a common unit of measurement that models that value. This facilitates commerce with out complex property exchange logistics.
