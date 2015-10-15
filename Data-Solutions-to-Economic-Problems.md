@@ -1,0 +1,1 @@
+Without accurate access to information
