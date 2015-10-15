@@ -47,7 +47,7 @@ A very linear model.  The `<scarcity of commodity>` and `<scarcity of commodity>
 ## This solves the problem of cyclical consumption and instead replaces it with an incentive to create supply that meets demand. 
 
 Exceeding demand would devalue a commodity; scarcity would increase its value. This now places the burden of competition on decreasing the time it takes to produce a commodity for a human being and the quality by which it is created. It is in this margin between a producer and market averages that profit lies. However without fair and equal access to currency this paradigm is flawed.
-****Everyone can issue currency!
+**Everyone can issue currency!**
 
 ##Prometheus asserts that a spark is a promissory note for -1 seconds of the issuers life
 Sparks may be created by any user on the network as a promise to provide real world value equivalent to a second of their time to someone else on the network who agrees with its value. We do not allow modeling of less than a second for practicality purposes. The value takes the form of goods and services. These can also be thought of as the exchanged commodities. When a good is created or a service is rendered value was created in the real world. A human being can only recover the loss of time spent in this way by enlisting the aid of humans who created value in other more immediately useful ways. This is the nature of commerce. 
