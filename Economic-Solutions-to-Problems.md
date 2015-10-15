@@ -37,9 +37,9 @@ So if all bankers do is model then programmers must...super model....(puns are n
 
 We must solve the unfairness. We must first decentralize the idea of value. Prometheus asserts time is the most valuable thing a human being posessses. As stated in the <a href="http://whitepaper.prometheus.network">whitpaper</a>, it is possessed by everyone and it is the very same resource central banks attempt to control with registration of birth. Their system siphons this value with mathematical fraud. They provide a non-linear model for currency for a very linear commodity.
 
-The Prometheus network asserts the following model for valuing commodities.
+#Prometheus asserts the following model for valuing commodities.
 ```
 <value of commodity> = <time spent in producing commodity> + <scarcity of commodity> + <quality of commodity's production>
 ````
-A very linear model.  The `<scarcity of commodity>` and `<scarcity of commodity>` could be both positive or negative factors depending directly on supply and demand and are needed in order to model the fact that not everyone's time is spent equally.
+A very linear model.  The `<scarcity of commodity>` and `<scarcity of commodity>` could be both positive or negative factors depending directly on supply and demand and are needed in order to model the fact that not everyone's time is spent equally. This allows the potential for an open commodities market but does not limit it to being open.
  
