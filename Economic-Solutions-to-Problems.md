@@ -29,7 +29,7 @@ Capitalism with commodity backed currency as its token have the drawbacks of
 Both have benefits of
 * incentivizing production
 * incentivizing human cooperation
-* common provides unit of measurement for value to humans
+* provides common unit of measurement for value to humans
 
 ###Think like a banker!
 
@@ -49,7 +49,17 @@ A very linear model.  The `<scarcity of commodity>` and `<scarcity of commodity>
 Exceeding demand would devalue a commodity; scarcity would increase its value. This now places the burden of competition on decreasing the time it takes to produce a commodity for a human being and the quality by which it is created. It is in this margin between a producer and market averages that profit lies. However without fair and equal access to currency this paradigm is flawed.
 ###Everyone can issue currency
 
-##Prometheus asserts that a the spark is a promissory note  for -1 seconds of the issuers life
-Sparks may be created by any user on the network as a promise to provide real world value equivalent to as second of their time to someone else on the network who agrees with its value. We do not allow modeling of less than a second for practicality purposes. The value takes the form of goods and services.
+##Prometheus asserts that a the spark is a promissory note for -1 seconds of the issuers life
+Sparks may be created by any user on the network as a promise to provide real world value equivalent to a second of their time to someone else on the network who agrees with its value. We do not allow modeling of less than a second for practicality purposes. The value takes the form of goods and services. These can also be thought of as the exchanged commodities. When a good is created or a service is rendered value was created in the real world. A human being can only recover the loss of time spent in this way by enlisting the aid of humans who created value in other more immediately useful ways. This is the nature of commerce. 
+
+###No one who can provide value to other people is without money.
+We now have the foundations of a system with the benefits of
+* mathematically sound form of basic income
+* incentivizes human cooperation
+* closely values human life
+* disincentivizes counterfeiting
+* disincentivizes abuse of natural resources
+* 1:1 debt cancellation
+* provides common unit of measurement for value of commodities to humans
 
  
