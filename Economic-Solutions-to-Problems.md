@@ -10,3 +10,13 @@ Capitalism with fiat currency as its token under central banks have the drawback
 * creates propaganda as value
 * Gives semi-permanent unfair advantages to those with more capital
 * aggregates power in groups and disenfranchises individuals
+* incentivizes counterfeiting
+
+Capitalism with commodity backed currency as its token have the drawbacks of
+* real scarcity
+* aggregates power in groups and disenfranchises individuals
+* contextual devaluation
+* incentivizes counterfeiting
+* incentivizes abuse of natural resources
+* incentivizes imperialism to gain resources
+* demeaning affect on value of human life
