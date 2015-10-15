@@ -46,5 +46,5 @@ We must solve the unfairness. We must first decentralize the idea of value. Prom
 A very linear model.  The `<scarcity of commodity>` and `<scarcity of commodity>` could be both positive or negative factors depending directly on supply and demand and are needed in order to model the fact that not everyone's time is spent equally. This allows the potential for an open commodities market but does not limit it to being open.
 ## This solves the problem of cyclical consumption and instead replaces it with an incentive to create supply that meets demand. 
 
-Exceeding demand would devalue a commodity; scarcity would increase its value. This now places the burden of competition on decreasing the time it takes to produce a commodity for a human being and the quality by which it is created.
+Exceeding demand would devalue a commodity; scarcity would increase its value. This now places the burden of competition on decreasing the time it takes to produce a commodity for a human being and the quality by which it is created. It is in this margin between a producer and market averages that profit lies.
  
