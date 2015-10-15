@@ -41,4 +41,5 @@ The Prometheus network asserts the following model for valuing commodities.
 ```
 <value of commodity> = <time spent in producing commodity> + <scarcity of commodity> + <quality of commodity's production>
 ````
+A very linear model.  The `<scarcity of commodity>` and `<scarcity of commodity>` could be both positive or negative factors depending directly on supply and demand and are needed in order to model the fact that not everyone's time is spent equally.
  
