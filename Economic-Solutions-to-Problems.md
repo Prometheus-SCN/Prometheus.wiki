@@ -1,4 +1,4 @@
-#tldr; Think like a banker
+### tldr; Think like a banker
 Capitalism with fiat currency as its token under central banks have the drawbacks of
 * cyclical consumption to pay debt
 * impossible to repay debt
