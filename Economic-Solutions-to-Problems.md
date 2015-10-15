@@ -35,9 +35,9 @@ The primary role of a banker is to store valuables to humans and create a common
 
 So if all bankers do is model then programmers must...super model....(puns are not a crime). Programmers do what bankers and government do for a living on steroids. They create models, rules, and economies out of thin air that are potentially as valuable or more so than gold. This is why the infrastructures of the world depend on their ideas more so than bankers, governments, and politicians. Almost every MMORPG developer solves more complex economic issues than politicians do. Truth be told no economic issue could ever be solved by politicians under central banking. The system isn't broken it's just unfair.
 
-We must solve the unfairness. We must first decentralize the idea of value. Prometheus asserts time is the most valuable thing a human being posessses. As stated in the <a href="http://whitepaper.prometheus.network">whitpaper</a>, it is possessed by everyone and it is the very same resource central banks attempt to control with registration of birth. Their system siphons this value with mathematical fraud. They provide a non-linear model for currency for a very linear commodity.
+We must solve the unfairness. We must first decentralize the idea of value. Prometheus asserts time is the most valuable thing a human being posessses. As stated in the <a href="http://whitepaper.prometheus.network">whitpaper</a>, it is possessed by everyone and it is the very same resource central banks attempt to control with registration of birth. Their system siphons this value with mathematical fraud. They provide a non-linear model for currency for a very linear commodity, human life.
 
-#Prometheus asserts the following model for valuing commodities.
+#Prometheus asserts the following model for valuing all commodities.
 ```
 <value of commodity> = <time spent in producing commodity> + <scarcity of commodity> + <quality of commodity's production>
 ````
