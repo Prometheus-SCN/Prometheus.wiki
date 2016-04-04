@@ -1,2 +1,2 @@
-TLDR; People are connected
+##TLDR; People are connected
 Once a fair model for currency is established as a measure of value, we as humanity will have the capability to both quantitatively and qualitatively express their unique individual, cultural, and societal values better than any prior period. When people seek to organize they will become acutely aware of the value of the economies their groupings are trying preserve.
