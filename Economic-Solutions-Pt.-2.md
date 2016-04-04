@@ -3,3 +3,8 @@ It then becomes apparent that human beings do not need governments but fair and 
 
 ##Social Currency Network...
 To describe the connection of individual human issuers of currency to each other and the commercial relationships they establish between themselves to distribute goods and service, we have coined the term Social Currency Network. It is literally implemented as a series of p2p protocols that provide commerce as a service but conceptually it is a model of human interaction. The things people do for and to each other have profound effect on their world. The economic models thus far do not effectively communicate these effects nor are they an effective means of manipulating these interactions for their collective or individual benefit.
+
+##Political Enfranchisement
+
+##Cooperative Economics
+Current Economic models do not reward cooperation. It may force the enemy of your enemy to be your friend but what happens when you defeat your common enemy?
